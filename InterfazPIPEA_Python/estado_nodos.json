@@ -46,29 +46,110 @@
         ],
         "mapeos_actuales": [
           {
-            "disparador": "e",
-            "evento": "encendida",
-            "topico_evento": "pipea/evento/encendida"
+            "disparador": "a",
+            "evento": "adios",
+            "topico_evento": "pipea/evento/adios"
           },
           {
-            "disparador": "f",
-            "evento": "feliz",
-            "topico_evento": "pipea/evento/feliz"
-          },
-          {
-            "disparador": "o",
-            "evento": "sorpresa",
-            "topico_evento": "pipea/evento/sorpresa"
-          },
-          {
-            "disparador": "g",
-            "evento": "emergencia",
-            "topico_evento": "pipea/evento/emergencia"
+            "disparador": "b",
+            "evento": "sofiaLLora",
+            "topico_evento": "pipea/evento/sofiaLLora"
           },
           {
             "disparador": "c",
-            "evento": "hola",
-            "topico_evento": "pipea/evento/hola"
+            "evento": "llueve",
+            "topico_evento": "pipea/evento/llueve"
+          },
+          {
+            "disparador": "h",
+            "evento": "anochece",
+            "topico_evento": "pipea/evento/anochece"
+          }
+        ],
+        "conectado": false,
+        "ultimo_visto": null
+      },
+      "sofia_01": {
+        "node_id": "sofia_01",
+        "nombre": "Pantalla SofíEA (sofia)",
+        "rol": "reacciona",
+        "tipo": "sofiea",
+        "personajes": [
+          "sofia"
+        ],
+        "parametros_disponibles": [
+          {
+            "id": "reaccion_sofia",
+            "nombre": "Reacción de SofíEA",
+            "tipo": "lista",
+            "opciones": [
+              "apagada",
+              "encendida",
+              "tranquila",
+              "feliz",
+              "triste",
+              "sorpresa",
+              "sospecha",
+              "susto",
+              "wacala",
+              "ok",
+              "no_ok",
+              "al_reves",
+              "izquierda",
+              "derecha",
+              "arriba",
+              "abajo",
+              "pregunta",
+              "cuidado",
+              "emergencia",
+              "musica"
+            ]
+          }
+        ],
+        "acciones_actuales": [
+          {
+            "evento": "llueve",
+            "topico_evento": "pipea/evento/llueve",
+            "accion": "",
+            "parametros": {
+              "reaccion_sofia": "al_reves"
+            }
+          },
+          {
+            "evento": "sofiaLLora",
+            "topico_evento": "pipea/evento/sofiaLLora",
+            "accion": "",
+            "parametros": {
+              "reaccion_sofia": "no_ok"
+            }
+          },
+          {
+            "evento": "soloGuitarra",
+            "topico_evento": "pipea/evento/soloGuitarra",
+            "accion": "",
+            "parametros": {
+              "reaccion_sofia": "musica"
+            }
+          }
+        ],
+        "conectado": false,
+        "ultimo_visto": null,
+        "multiples_activadores": true
+      },
+      "boton_01": {
+        "node_id": "boton_01",
+        "nombre": "Pulsador Escenario (BotonEA)",
+        "rol": "propone",
+        "tipo": "pulsador",
+        "multiples_activadores": false,
+        "personajes": [
+          "banda"
+        ],
+        "mapeos_actuales": [
+          {
+            "disparador": "",
+            "evento": "soloGuitarra",
+            "topico_evento": "pipea/evento/soloGuitarra"
           }
         ],
         "conectado": false,
@@ -149,93 +230,27 @@
         ],
         "acciones_actuales": [
           {
-            "evento": "hola",
-            "topico_evento": "pipea/evento/hola",
+            "evento": "sofiaLLora",
+            "topico_evento": "pipea/evento/sofiaLLora",
             "accion": "soloGuitarra",
             "parametros": {
-              "escena_secuencia": "soloGuitarra",
-              "intensidad": 255,
-              "duracion": 1,
+              "escena_secuencia": "oscura",
+              "intensidad": 0,
+              "duracion": 0,
               "paleta": "1",
               "curva": "l"
             }
-          }
-        ],
-        "conectado": false,
-        "ultimo_visto": null,
-        "multiples_activadores": true
-      },
-      "boton_01": {
-        "node_id": "boton_01",
-        "nombre": "Pulsador Escenario (BotonEA)",
-        "rol": "propone",
-        "tipo": "pulsador",
-        "multiples_activadores": false,
-        "personajes": [
-          "banda"
-        ],
-        "mapeos_actuales": [
-          {
-            "disparador": "",
-            "evento": "soloGuitarra",
-            "topico_evento": "pipea/evento/soloGuitarra"
-          }
-        ],
-        "conectado": false,
-        "ultimo_visto": null
-      },
-      "sofia_01": {
-        "node_id": "sofia_01",
-        "nombre": "Pantalla SofíEA (sofia)",
-        "rol": "reacciona",
-        "tipo": "sofiea",
-        "personajes": [
-          "sofia"
-        ],
-        "parametros_disponibles": [
-          {
-            "id": "reaccion_sofia",
-            "nombre": "Reacción de SofíEA",
-            "tipo": "lista",
-            "opciones": [
-              "apagada",
-              "encendida",
-              "tranquila",
-              "feliz",
-              "triste",
-              "sorpresa",
-              "sospecha",
-              "susto",
-              "wacala",
-              "ok",
-              "no_ok",
-              "al_reves",
-              "izquierda",
-              "derecha",
-              "arriba",
-              "abajo",
-              "pregunta",
-              "cuidado",
-              "emergencia",
-              "musica"
-            ]
-          }
-        ],
-        "acciones_actuales": [
-          {
-            "evento": "hola",
-            "topico_evento": "pipea/evento/hola",
-            "accion": "encendida",
-            "parametros": {
-              "reaccion_sofia": "encendida"
-            }
           },
           {
-            "evento": "feliz",
-            "topico_evento": "pipea/evento/feliz",
-            "accion": "feliz",
+            "evento": "adios",
+            "topico_evento": "pipea/evento/adios",
+            "accion": "",
             "parametros": {
-              "reaccion_sofia": "feliz"
+              "escena_secuencia": "soloBateria",
+              "intensidad": 0,
+              "duracion": 0,
+              "paleta": "1",
+              "curva": "l"
             }
           }
         ],
@@ -245,8 +260,8 @@
       }
     },
     "configurados": [
-      "sofia_01",
       "lucia_segura_01",
+      "sofia_01",
       "tecladopc_01"
     ]
   },
@@ -272,9 +287,9 @@
         "descripcion": "",
         "origen": "nodo"
       },
-      "Ambiente": {
-        "nombre": "Ambiente",
-        "descripcion": "Ambiente",
+      "ambiente": {
+        "nombre": "ambiente",
+        "descripcion": "agrupa todos los nodos que le pueden dar vida al ambiente, por ejemplo: pantallas de humo, música, luces, etc.",
         "origen": "usuario"
       }
     },
@@ -283,34 +298,35 @@
         "personajes": [
           "sofia",
           "chispanuria",
-          "Ambiente"
+          "chispafidel",
+          "ambiente"
         ],
-        "comentarios": ""
-      },
-      "boton_01": {
-        "personajes": [
-          "banda"
-        ],
-        "comentarios": ""
+        "comentarios": "el teclado se usa para controlar personajes en el escenario, según se necesite"
       },
       "sofia_01": {
         "personajes": [
           "sofia"
         ],
-        "comentarios": ""
+        "comentarios": "sofia es una actriza de botellasEA"
       },
-      "lucia_segura_01": {
+      "boton_01": {
         "personajes": [
           "banda"
         ],
-        "comentarios": ""
+        "comentarios": "El pulsador representa a un miembro de la banda."
+      },
+      "lucia_segura_01": {
+        "personajes": [
+          "ambiente"
+        ],
+        "comentarios": "Son las luces del lado izquierdo del escenario, forman parte del ambiente"
       }
     },
     "pies": [
       {
-        "id": "pie_1795665401139_8i6p",
-        "pie": "hola",
-        "personajeEscena": "sofia",
+        "id": "pie_1795987430870_jjxa",
+        "pie": "sofia se pone triste por que, por que anochece",
+        "personajeEscena": "ambiente",
         "proponentes": [
           {
             "node_id": "tecladopc_01",
@@ -320,9 +336,10 @@
             "disparador": "a"
           }
         ],
-        "evento": "adios",
+        "evento": "anochece",
         "personajesReaccionan": [
-          "sofia"
+          "sofia",
+          "ambiente"
         ],
         "reactivos": [
           {
@@ -361,10 +378,98 @@
               }
             ],
             "parametros": {
-              "reaccion_sofia": "derecha"
+              "reaccion_sofia": "triste"
+            }
+          },
+          {
+            "node_id": "lucia_segura_01",
+            "nombre": "Luces DMX (Lucía Segura)",
+            "personaje": "ambiente",
+            "seleccionado": true,
+            "accion": "",
+            "parametros_disponibles": [
+              {
+                "id": "escena_secuencia",
+                "nombre": "Escena / Secuencia / Acción",
+                "tipo": "lista",
+                "opciones": [
+                  "oscura",
+                  "coloresFrios",
+                  "coloresCalidos",
+                  "coloresVivos",
+                  "introOscura",
+                  "frioSuave",
+                  "frioFuerte",
+                  "calidoSuave",
+                  "calidoFuerte",
+                  "cumbiaSuave",
+                  "cumbiaFuerte",
+                  "soloGuitarra",
+                  "soloBajo",
+                  "soloBateria",
+                  "cero",
+                  "derecha",
+                  "izquierda",
+                  "circulos"
+                ]
+              },
+              {
+                "id": "intensidad",
+                "nombre": "Intensidad (0-255)",
+                "tipo": "int",
+                "min": 0,
+                "max": 255
+              },
+              {
+                "id": "duracion",
+                "nombre": "Duración transición (s)",
+                "tipo": "int",
+                "min": 0,
+                "max": 30
+              },
+              {
+                "id": "paleta",
+                "nombre": "Paleta (LuciEA)",
+                "tipo": "lista",
+                "opciones": [
+                  "1",
+                  "m",
+                  "p",
+                  "d",
+                  "a",
+                  "D"
+                ]
+              },
+              {
+                "id": "curva",
+                "nombre": "Curva (ChuncheDMX)",
+                "tipo": "lista",
+                "opciones": [
+                  "l",
+                  "c",
+                  "r",
+                  "s"
+                ]
+              }
+            ],
+            "parametros": {
+              "escena_secuencia": "oscura",
+              "intensidad": 41,
+              "duracion": 30,
+              "paleta": "m",
+              "curva": "c"
             }
           }
         ]
+      },
+      {
+        "id": "pie_1795987432432_q3gn",
+        "pie": "",
+        "personajeEscena": "",
+        "proponentes": [],
+        "evento": "",
+        "personajesReaccionan": [],
+        "reactivos": []
       }
     ]
   }
